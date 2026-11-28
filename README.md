@@ -2,7 +2,7 @@
 
 A standalone Python debugging workbench built during the November 23–December 2, 2026 Muse Ember Hackathon. Paste a traceback and, optionally, the few lines around the error. Review the exact data first. Muse Ember returns a likely cause, evidence, one diagnostic test, and how to interpret its result. It never executes or edits pasted code.
 
-[Watch the three-minute demo](https://github.com/moh831-x/traceback-coach/releases/download/hackathon-demo/traceback-coach-demo.mp4) · [Narration transcript](docs/demo-narration.txt)
+[Watch the three-minute demo](https://github.com/moh831-x/traceback-coach/releases/download/hackathon-resubmission/traceback-coach-demo.mp4) · [Narration transcript](docs/demo-narration.txt)
 
 ![Traceback Coach local workbench](docs/workbench.png)
 
@@ -42,7 +42,25 @@ On November 28, 2026, the complete browser → local API → Meta Model API → 
 
 A second genuine call appears in [evidence/ember-demo-dictionary.json](evidence/ember-demo-dictionary.json). Together: **474 input tokens, 438 completion tokens, 116 cached input tokens; estimated $0.000255264**. The filtered Meta Usage dashboard independently showed these token totals and two requests, with spend rounded to `$0.00`. The three-minute demo uses actual browser captures and synthetic narration.
 
-After each successful live call, **Download prompt/token trace** exports the reviewed input, full fixed instructions, response, provider token counts, and estimated cost. The browser creates the download on request; the server does not persist pasted inputs or model outputs. Review exported files before sharing.
+After each successful UI live call, **Download prompt/token trace** exports the reviewed input, full fixed instructions, response, provider token counts, and estimated cost. The browser creates the download on request; the server does not persist pasted inputs or model outputs. Review exported files before sharing.
+
+## Repository-scale research
+
+The separate [research harness](bench/README.md) generated **720 candidate diagnostic cards** from **3,137 distinct public Python files** across CPython, Django, pandas, SciPy, scikit-learn, and SymPy. **585 cards matched the exact requested path, line, and source quote** and are included in the local catalog; **135 citation failures** are retained separately. A matching citation does not establish that the explanation or diagnostic is correct. Corpus code and model diagnostics were not executed.
+
+The run made **24 real Muse Ember requests**, using **16,826,133 input tokens** and **94,291 completion tokens**. Research cost is estimated at **$5.187730416** using the applicable long-context and cached-token rates. Including the two UI calls, estimated Ember usage is **$5.187985680**. Official credit-consumption evidence accompanies the hackathon submission.
+
+- [Catalog](evidence/source-catalog/catalog.jsonl), [excluded citations](evidence/source-catalog/rejected-citations.jsonl), and [usage ledger](evidence/source-catalog/summary.json).
+- [Pinned source manifests](evidence/source-catalog/sources.json) and [third-party licenses](evidence/source-catalog/licenses).
+- [Complete prompt, response, and token traces](https://github.com/moh831-x/traceback-coach/releases/download/hackathon-resubmission/source-catalog-traces.zip).
+
+Search the accepted catalog without an API call:
+
+```sh
+python3 bench/find_card.py "ValueError format" --limit 3
+```
+
+The research CLI has its own explicit paid-run budget and is separate from the UI's 6 KB limit and 25-attempt cap. See [bench/README.md](bench/README.md) for methods, budget bounds, and limitations.
 
 ## Scope and original work
 

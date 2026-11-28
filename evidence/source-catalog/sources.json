@@ -1,0 +1,56 @@
+[
+  {
+    "repository": "python/cpython",
+    "commit": "49a344e67cd81fdf5bd16669c9ea65c47003a969",
+    "archive_sha256": "2c503ac50cc0227340449696b972a24bff4e5de05bf9cf86d6fdce00d5ca5ab5",
+    "source_url": "https://github.com/python/cpython/tree/49a344e67cd81fdf5bd16669c9ea65c47003a969",
+    "files": 2085,
+    "source_bytes": 41671909,
+    "prefix": "Lib/"
+  },
+  {
+    "repository": "pandas-dev/pandas",
+    "commit": "cba083cdf1fdcb722e29eb9c37f8749d63b21fe9",
+    "archive_sha256": "915157690ef578f4ce32f111f0bb08cf077646d76889701be7563d0972a1d31b",
+    "source_url": "https://github.com/pandas-dev/pandas/tree/cba083cdf1fdcb722e29eb9c37f8749d63b21fe9",
+    "files": 1447,
+    "source_bytes": 25640469,
+    "prefix": "pandas/"
+  },
+  {
+    "repository": "sympy/sympy",
+    "commit": "da9c82f412b3c523e086245ae30097fcb609b3b2",
+    "archive_sha256": "bbe37d99cf86d9ebbc86bb7b35189a789ddfae1045e45e18a3292b501c801fa3",
+    "source_url": "https://github.com/sympy/sympy/tree/da9c82f412b3c523e086245ae30097fcb609b3b2",
+    "files": 1558,
+    "source_bytes": 28175907,
+    "prefix": "sympy/"
+  },
+  {
+    "repository": "django/django",
+    "commit": "c896b3e536e55ca6cf55515b236ba11cfda072b0",
+    "archive_sha256": "c42d29720b54bfd75496285b7f0e79e099232951347055252d3ef0b7fa9e52cc",
+    "source_url": "https://github.com/django/django/tree/c896b3e536e55ca6cf55515b236ba11cfda072b0",
+    "files": 909,
+    "source_bytes": 5961063,
+    "prefix": "django/"
+  },
+  {
+    "repository": "scikit-learn/scikit-learn",
+    "commit": "8fb0da7eae574949345276f4923091945e34efc3",
+    "archive_sha256": "7021f811c7d8d77a8818e669f4f6daae21d393c7253b0766d2f005b3de63a969",
+    "source_url": "https://github.com/scikit-learn/scikit-learn/tree/8fb0da7eae574949345276f4923091945e34efc3",
+    "files": 673,
+    "source_bytes": 13800839,
+    "prefix": "sklearn/"
+  },
+  {
+    "repository": "scipy/scipy",
+    "commit": "19b7878a83e70d1e7b3966c23501ca59f57bd03d",
+    "archive_sha256": "374fbf5a3054c391c4c518ce97aefdfb83b9bd86d5c4a59da04740038fc2234b",
+    "source_url": "https://github.com/scipy/scipy/tree/19b7878a83e70d1e7b3966c23501ca59f57bd03d",
+    "files": 822,
+    "source_bytes": 21337642,
+    "prefix": "scipy/"
+  }
+]
