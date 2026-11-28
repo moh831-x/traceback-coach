@@ -2,6 +2,10 @@
 
 A standalone Python debugging workbench built during the November 23–December 2, 2026 Muse Ember Hackathon. Paste a traceback and, optionally, the few lines around the error. Review the exact data first. Muse Ember returns a likely cause, evidence, one diagnostic test, and how to interpret its result. It never executes or edits pasted code.
 
+[Watch the three-minute demo](https://github.com/moh831-x/traceback-coach/releases/download/hackathon-demo/traceback-coach-demo.mp4) · [Narration transcript](docs/demo-narration.txt)
+
+![Traceback Coach local workbench](docs/workbench.png)
+
 ## Try it offline
 
 Requires Python 3.11+; no package install. From this folder:
@@ -35,6 +39,8 @@ Eight tests exercise the local HTTP routes, concurrent attempt limits, redaction
 ## Verified live evidence
 
 On November 28, 2026, the complete browser → local API → Meta Model API → rendered card → JSON download flow was verified with `muse-ember-1.0`. The unmodified downloaded receipt is [evidence/ember-live-dictionary.json](evidence/ember-live-dictionary.json): **237 input tokens, 209 completion tokens, estimated $0.0001282** using standard Ember rates. This is a token-based estimate, not a billed-spend claim. The submission includes Meta's usage screenshot separately.
+
+A second genuine call appears in [evidence/ember-demo-dictionary.json](evidence/ember-demo-dictionary.json). Together: **474 input tokens, 438 completion tokens, 116 cached input tokens; estimated $0.000255264**. The filtered Meta Usage dashboard independently showed these token totals and two requests, with spend rounded to `$0.00`. The three-minute demo uses actual browser captures and synthetic narration.
 
 After each successful live call, **Download prompt/token trace** exports the reviewed input, full fixed instructions, response, provider token counts, and estimated cost. The browser creates the download on request; the server does not persist pasted inputs or model outputs. Review exported files before sharing.
 
