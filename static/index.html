@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Traceback Coach</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><main>
+<header><div class="brand"><span class="mark" aria-hidden="true">&gt;_</span> ZIP1 LABS</div><span id="mode" class="badge" role="status">Loading…</span></header>
+<section class="intro"><div class="eyebrow">PYTHON DEBUGGING WORKBENCH</div><h1>Traceback Coach<span>.</span></h1><p>Understand the error. Run one small test. Learn what actually broke.</p></section>
+<div class="layout">
+<section class="panel" aria-labelledby="title"><div class="panel-header"><span class="step">01 / INPUT</span><h2 id="title">What failed?</h2></div>
+<div class="examples"><label for="example">Try an example</label><select id="example"><option value="">Choose an example</option></select><button id="offline" type="button" disabled>Show offline card</button></div>
+<label for="trace">Python traceback</label><textarea id="trace" rows="8" placeholder="Traceback (most recent call last):" spellcheck="false" maxlength="6000"></textarea>
+<label for="code">Relevant code <span class="muted">(optional)</span></label><textarea id="code" rows="4" placeholder="Paste only the lines around the error." spellcheck="false" maxlength="6000"></textarea>
+<button id="preview" type="button" class="primary" disabled>Preview what will be sent</button>
+<p class="small">Nothing you paste is executed. Review the preview for private values or secrets before sending.</p>
+<section id="review" hidden aria-labelledby="review-title"><h3 id="review-title">Review before sending</h3><p class="small">This is the exact traceback and code payload sent to Meta, alongside fixed debugging instructions. Basic redaction can miss secrets.</p><pre id="payload" tabindex="0"></pre><button id="analyze" type="button" class="primary" disabled>Send to Muse Ember</button><p id="quota" class="small"></p></section>
+<p id="error" role="alert"></p>
+</section>
+<section class="panel results" aria-labelledby="results-title"><div class="panel-header"><span class="step">02 / COACHING CARD</span><h2 id="results-title">Your next move</h2></div>
+<div id="placeholder" class="placeholder"><div aria-hidden="true">{ }</div><p>Load an example or review a traceback to get started.</p></div>
+<div id="card" hidden aria-live="polite"><span id="source" class="badge"></span><dl><dt>Likely cause</dt><dd id="explanation"></dd><dt>Evidence</dt><dd id="evidence"></dd><dt>One test to try</dt><dd id="next_test"></dd><dt>What the result means</dt><dd id="expected"></dd></dl><p id="tokens" class="small"></p><button id="export" type="button" hidden>Download prompt/token trace</button><p id="export-note" class="small" hidden>The download includes the reviewed input, instructions, response, tokens and estimated cost. Share only after reviewing it.</p></div>
+</section>
+</div><footer>Local workbench · No account · No pasted code execution</footer>
+</main></body></html>
